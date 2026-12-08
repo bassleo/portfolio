@@ -6,18 +6,12 @@
 
 [Quelques lignes sur le parcours, la formation et les objectifs en cybersécurité.]
 
-## Centres d'intérêt
+## Informations à présenter sur l'accueil
 
-- [Domaine ou sujet étudié]
-- [Domaine ou sujet étudié]
+- **Nom :** [à renseigner]
+- **Langues parlées et niveau :** [à renseigner]
+- **Compétences de base :** [à renseigner]
+- **Études :** [intitulé, établissement, période]
+- **Contact professionnel :** [adresse ou lien à ajouter]
 
-## Formation
-
-- **[Intitulé de la formation]** — [Établissement], [période]
-
-## Contact
-
-- **E-mail professionnel :** [adresse à ajouter]
-- **Profil professionnel :** [lien à ajouter]
-
-Ne pas publier d'adresse personnelle, de numéro privé ni d'information permettant de localiser ou d'identifier une personne sans nécessité.
+Ne publier que les informations que tu souhaites rendre publiques. Éviter les coordonnées privées et les données permettant de localiser une personne.

@@ -2,7 +2,7 @@
 
 Portfolio d'un étudiant en cybersécurité, conçu pour présenter ses compétences, ses projets et sa progression. Il met en regard deux approches complémentaires : la sécurité offensive et la défense des systèmes.
 
-> **État du projet :** structure initiale — version `v0.1.1`.
+> **État du projet :** première version du site — version `v0.2`.
 
 ## Objectifs
 
@@ -10,6 +10,16 @@ Portfolio d'un étudiant en cybersécurité, conçu pour présenter ses compéte
 - Documenter des projets pratiques avec leur contexte, leur démarche et leurs résultats.
 - Illustrer les compétences offensives et défensives sans réduire la cybersécurité à une seule spécialité.
 - Garder un portfolio clair, vérifiable et régulièrement mis à jour.
+
+## Pages du portfolio
+
+Le site comporte trois pages reliées par une navigation commune, disponibles en français et en anglais :
+
+- **Accueil** — présentation personnelle, études, langues et compétences de base.
+- **Cybersécurité offensive** — connaissances et projets réalisés dans des environnements autorisés.
+- **Cybersécurité défensive** — connaissances et projets autour de la détection, de l'investigation et de la réduction des risques.
+
+Le bouton `FR / EN` change la langue sans recharger la page. Les liens internes conservent la langue choisie.
 
 ## Axes du portfolio
 
@@ -37,14 +47,19 @@ Les projets pourront relier les deux perspectives : reproduire un scénario dans
 ```text
 portfolio/
 ├── README.md
+├── index.html
+├── offensive.html
+├── defensive.html
 ├── public/
 │   ├── images/
 │   │   └── .gitkeep
 │   └── documents/
 │       └── .gitkeep
 ├── src/
-│   ├── components/
-│   │   └── .gitkeep
+│   ├── scripts/
+│   │   └── site.js
+│   ├── styles/
+│   │   └── site.css
 │   ├── content/
 │   │   ├── profile/
 │   │   │   └── profile.md
@@ -59,10 +74,6 @@ portfolio/
 │   │   │   └── skills.md
 │   │   └── certifications/
 │   │       └── certifications.md
-│   ├── pages/
-│   │   └── .gitkeep
-│   └── styles/
-│       └── .gitkeep
 └── docs/
     ├── methodology/
     │   └── README.md
@@ -70,7 +81,7 @@ portfolio/
         └── template.md
 ```
 
-Cette arborescence sépare les contenus du futur site de son interface. Les dossiers `components`, `pages` et `styles` attendent le choix d'une technologie ; les fichiers `.gitkeep` permettent de conserver ces dossiers dans Git. Les contenus des projets sont séparés par domaine pour faciliter leur lecture, tandis que les composants et styles partagés resteront communs.
+Le site est volontairement réalisé en HTML, CSS et JavaScript sans dépendance de build. Les traductions de l'interface sont centralisées dans `src/scripts/site.js`; les fichiers Markdown servent de modèles pour préparer les informations et fiches projet.
 
 ## Présentation d'un projet
 
@@ -88,8 +99,17 @@ Les démonstrations offensives sont limitées aux environnements de laboratoire 
 
 ## Évolutions prévues
 
-- [ ] Définir l'identité visuelle et la technologie du site.
 - [ ] Renseigner la présentation du profil et les moyens de contact.
 - [ ] Publier des fiches de projets offensifs et défensifs réalisés en environnement autorisé.
 - [ ] Ajouter les compétences, formations et certifications pertinentes.
 - [ ] Préparer le déploiement du portfolio.
+
+## Prévisualisation locale
+
+Depuis la racine du dépôt, lancez un serveur statique, puis ouvrez l'adresse indiquée :
+
+```powershell
+py -m http.server 8000
+```
+
+Par exemple, ouvrez `http://localhost:8000/` dans votre navigateur.
