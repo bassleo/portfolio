@@ -2,7 +2,7 @@
 
 Portfolio d'un étudiant en cybersécurité, conçu pour présenter ses compétences, ses projets et sa progression. Il met en regard deux approches complémentaires : la sécurité offensive et la défense des systèmes.
 
-> **État du projet :** initialisation — version `v0.1`.
+> **État du projet :** structure initiale — version `v0.1.1`.
 
 ## Objectifs
 
@@ -39,25 +39,38 @@ portfolio/
 ├── README.md
 ├── public/
 │   ├── images/
+│   │   └── .gitkeep
 │   └── documents/
+│       └── .gitkeep
 ├── src/
 │   ├── components/
+│   │   └── .gitkeep
 │   ├── content/
 │   │   ├── profile/
+│   │   │   └── profile.md
 │   │   ├── projects/
 │   │   │   ├── offensive/
+│   │   │   │   └── README.md
 │   │   │   ├── defensive/
+│   │   │   │   └── README.md
 │   │   │   └── transversal/
+│   │   │       └── README.md
 │   │   ├── skills/
+│   │   │   └── skills.md
 │   │   └── certifications/
+│   │       └── certifications.md
 │   ├── pages/
+│   │   └── .gitkeep
 │   └── styles/
+│       └── .gitkeep
 └── docs/
     ├── methodology/
+    │   └── README.md
     └── project-reports/
+        └── template.md
 ```
 
-Cette arborescence est une proposition de départ : les dossiers et technologies seront ajoutés au fur et à mesure de la création du site. Les contenus des projets sont séparés par domaine pour faciliter leur lecture, tandis que les composants et styles partagés restent communs.
+Cette arborescence sépare les contenus du futur site de son interface. Les dossiers `components`, `pages` et `styles` attendent le choix d'une technologie ; les fichiers `.gitkeep` permettent de conserver ces dossiers dans Git. Les contenus des projets sont séparés par domaine pour faciliter leur lecture, tandis que les composants et styles partagés resteront communs.
 
 ## Présentation d'un projet
 
@@ -76,7 +89,7 @@ Les démonstrations offensives sont limitées aux environnements de laboratoire 
 ## Évolutions prévues
 
 - [ ] Définir l'identité visuelle et la technologie du site.
-- [ ] Ajouter la présentation du profil et les moyens de contact.
+- [ ] Renseigner la présentation du profil et les moyens de contact.
 - [ ] Publier des fiches de projets offensifs et défensifs réalisés en environnement autorisé.
 - [ ] Ajouter les compétences, formations et certifications pertinentes.
 - [ ] Préparer le déploiement du portfolio.
